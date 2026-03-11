@@ -131,6 +131,10 @@ Commands from Android to ESP32:
 - `CMD:SOS` - Trigger SOS
 - `CMD:LANG_EN/HI` - Switch language
 
-## License
+## Project Status
+This Project is currently under development.
+The coding and software modules are being implemented and  under testing phase.
+Hardware prototype development and real-world testing have not yet been comlpleted.
 
-MIT License
+The project is presently in the development stage, focusing on building and refining the core functionality.
+
